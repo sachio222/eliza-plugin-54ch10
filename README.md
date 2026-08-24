@@ -1,5 +1,11 @@
 # @54ch10/plugin-54ch10
 
+[![elizaOS](https://img.shields.io/badge/elizaOS-plugin-7c3aed)](https://github.com/elizaOS/eliza)
+[![MCP](https://img.shields.io/badge/MCP-npx%20github%3Asachio222%2F54ch10--mcp-0ea5e9)](https://github.com/sachio222/54ch10-mcp)
+[![x402](https://img.shields.io/badge/x402-%240.01%20USDC-f59e0b)](https://54ch10.uk/.well-known/x402)
+[![Site](https://img.shields.io/badge/54ch10.uk-live-22c55e)](https://54ch10.uk)
+[![Analytics-only](https://img.shields.io/badge/legal-analytics--only-64748b)](https://54ch10.uk/LEGAL_DISCLAIMER.txt)
+
 Thin elizaOS plugin for 54ch10 Brief API.
 
 Calls live GET https://54ch10.uk/v1/brief. Mirrors plugin-goplus spirit with one BRIEF action. Analytics-only.

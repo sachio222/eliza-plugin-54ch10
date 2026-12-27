@@ -1,5 +1,5 @@
 /**
- * BRIEF action — calls live https://54ch10.uk/v1/brief
+ * BRIEF action — calls live https://linksafu.com/v1/brief
  * Analytics-only. Not financial, legal, or investment advice.
  */
 import type {
@@ -72,7 +72,7 @@ async function fetchBrief(
   const base =
     (runtime.getSetting?.("BRIEF_API_BASE") as string) ||
     process.env.BRIEF_API_BASE ||
-    "https://54ch10.uk";
+    "https://linksafu.com";
   const apiKey =
     (runtime.getSetting?.("BRIEF_API_KEY") as string) ||
     process.env.BRIEF_API_KEY ||
@@ -152,7 +152,7 @@ export const briefAction: Action = {
         brief: result.body,
         disclaimer: DISCLAIMER,
         payments:
-          "Free/demo: X-54ch10-Free (default). Stripe: BRIEF_API_KEY. x402: call https://54ch10.uk/v1/brief with USDC ($0.01) via @x402/fetch — this plugin does not auto-pay.",
+          "Free/demo: X-54ch10-Free (default). Stripe: BRIEF_API_KEY. x402: call https://linksafu.com/v1/brief with USDC ($0.01) via @x402/fetch — this plugin does not auto-pay.",
       };
       const out = JSON.stringify(payload, null, 2);
       if (callback) {

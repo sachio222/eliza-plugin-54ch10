@@ -1,6 +1,6 @@
 {
   "name": "@54ch10/plugin-54ch10",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "elizaOS plugin: pre-interact risk briefs via 54ch10 Brief API. Analytics-only.",
   "type": "module",
   "main": "dist/index.js",
@@ -31,7 +31,7 @@
   ],
   "license": "MIT",
   "author": "54ch10",
-  "homepage": "https://54ch10.uk",
+  "homepage": "https://linksafu.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/sachio222/eliza-plugin-54ch10.git"
@@ -49,7 +49,7 @@
       "BRIEF_API_BASE": {
         "type": "string",
         "description": "54ch10 API base URL",
-        "defaultValue": "https://54ch10.uk"
+        "defaultValue": "https://linksafu.com"
       },
       "BRIEF_API_KEY": {
         "type": "string",

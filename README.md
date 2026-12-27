@@ -2,17 +2,17 @@
 
 [![elizaOS](https://img.shields.io/badge/elizaOS-plugin-7c3aed)](https://github.com/elizaOS/eliza)
 [![MCP](https://img.shields.io/badge/MCP-npx%20github%3Asachio222%2F54ch10--mcp-0ea5e9)](https://github.com/sachio222/54ch10-mcp)
-[![x402](https://img.shields.io/badge/x402-%240.01%20USDC-f59e0b)](https://54ch10.uk/.well-known/x402)
-[![Site](https://img.shields.io/badge/54ch10.uk-live-22c55e)](https://54ch10.uk)
-[![Analytics-only](https://img.shields.io/badge/legal-analytics--only-64748b)](https://54ch10.uk/LEGAL_DISCLAIMER.txt)
+[![x402](https://img.shields.io/badge/x402-%240.01%20USDC-f59e0b)](https://linksafu.com/.well-known/x402)
+[![Site](https://img.shields.io/badge/linksafu.com-live-22c55e)](https://linksafu.com)
+[![Analytics-only](https://img.shields.io/badge/legal-analytics--only-64748b)](https://linksafu.com/LEGAL_DISCLAIMER.txt)
 
 Thin elizaOS plugin for 54ch10 Brief API.
 
-Calls live GET https://54ch10.uk/v1/brief. Mirrors plugin-goplus spirit with one BRIEF action. Analytics-only.
+Calls live GET https://linksafu.com/v1/brief. Mirrors plugin-goplus spirit with one BRIEF action. Analytics-only.
 
-- OpenAPI: https://54ch10.uk/openapi.json
-- AGENT.md: https://54ch10.uk/AGENT.md
-- x402: https://54ch10.uk/.well-known/x402
+- OpenAPI: https://linksafu.com/openapi.json
+- AGENT.md: https://linksafu.com/AGENT.md
+- x402: https://linksafu.com/.well-known/x402
 
 ## Install
 
@@ -28,7 +28,7 @@ Import plugin54ch10 from @54ch10/plugin-54ch10 and add it to character.plugins.
 
 | Param | Default | Purpose |
 |-------|---------|---------|
-| BRIEF_API_BASE | https://54ch10.uk | API base |
+| BRIEF_API_BASE | https://linksafu.com | API base |
 | BRIEF_API_KEY | empty | Optional Stripe 54k_ Bearer key |
 | BRIEF_USE_FREE | true | When no key, send X-54ch10-Free: 1 (20/UTC-day/IP) |
 
@@ -36,7 +36,7 @@ Import plugin54ch10 from @54ch10/plugin-54ch10 and add it to character.plugins.
 
 1. Free/demo (default) — no key; plugin sends X-54ch10-Free: 1.
 2. Stripe — set BRIEF_API_KEY.
-3. x402 — plugin does not auto-pay. Use @x402/fetch against https://54ch10.uk/v1/brief ($0.01 USDC Base/Solana), or Stripe key here.
+3. x402 — plugin does not auto-pay. Use @x402/fetch against https://linksafu.com/v1/brief ($0.01 USDC Base/Solana), or Stripe key here.
 
 ## Action: BRIEF
 
@@ -61,4 +61,4 @@ Do not open a noisy Discord #showcase post from automation. Human paste: gtm/out
 
 ## Disclaimer
 
-Informational only. https://54ch10.uk/LEGAL_DISCLAIMER.txt
+Informational only. https://linksafu.com/LEGAL_DISCLAIMER.txt
